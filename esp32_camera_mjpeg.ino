@@ -3,10 +3,10 @@
 #include <WiFiClientSecure.h>
 
 // --- 1. ใส่ข้อมูลของพี่ตรงนี้ ---
-const char* ssid = "vivo 1901";
-const char* password = "TOPG9041";
-const char* botToken = "8646086255:AAGJaRxsmJMtUWdiTCxFIEnwuknTNo-ZG40";
-const char* chatId = "8741881500";
+const char* ssid = "YOUR OWN HOTSSPOT'S NAME!!!";
+const char* password = "YOUR OWN HOTSHOT'S PASSWORD!!!";
+const char* botToken = "YOUR OWN TOKEN!!!";
+const char* chatId = "YOUR OWN CHAT ID!!!!";
 
 // การตั้งค่ากล้อง (AI-Thinker)
 #define PWDN_GPIO_NUM     32
